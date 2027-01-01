@@ -18,8 +18,7 @@ Track: Evaluation Pool Material · Mission: Consumer Platform / Personal Agent
   material_check checked 20 / complete 20 / needs_review 0 / rejected 0 /
   pending 20 at upload time.
 - Row states via `GET /api/evalpool/submissions/mine` afterwards:
-  31 admitted, 9 quarantine (`material_check_pending`), 0 rejected
-  (checked 1 Jan 2027 ~22:23 WIB; pending rows continue to be checked).
+  40 admitted, 0 quarantine, 0 rejected (checked 1 Jan 2027 ~22:35 WIB).
 
 ## Telegraph MCP meaningful use (testnet only)
 
